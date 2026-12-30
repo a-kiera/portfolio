@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
 
 /* body */
 
@@ -10,7 +11,6 @@ body{
     margin:0;
     background:#53571f;
     color:#f0ead8;
-    font:16px/1.7 'Google Sans Code',monospace
 }
 
 /* navbar */
@@ -34,11 +34,17 @@ nav .links a {
     font-family: 'Google Sans Code', monospace, Arial, sans-serif;
     text-decoration: none;
     padding: 14px 16px;
+    padding-bottom: 5px;
 }
 
 nav .links a:hover {
     font-weight: bold;
     color: #d2bf81;
+}
+
+.links a[aria-current]{
+    color: #d2bf81;
+    border-bottom:2px solid
 }
 
 
