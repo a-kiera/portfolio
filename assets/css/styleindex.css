@@ -1,14 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
 
 /* landing */
 
 .landing {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 48px 24px;
-    background-color: olive;
+    width: 100%;
+    max-width: 960px;       
+    margin: 0 auto;          
+    padding: 56px 24px;
+    display: grid;
+    grid-template-columns: 260px 1fr; 
+    gap: 48px;
+    align-items: center;    
 }
 
 /* landing tagline */
@@ -17,15 +20,13 @@ h1 {
     color: #f0ead8;
     font-family: 'Google Sans Code', monospace, Arial, sans-serif;
     font-size: 45px;
-    max-width: 100%;
 }
 
 /* landing welcome & intro text */
 
 p.welcome, p.intro {
     color: #f0ead8;
-    font-family: 'Google Sans Code', monospace, Arial, sans-serif;
-    text-align: center;
+    font-family: 'Figtree', monospace, Arial, sans-serif;
 }
 
 p.welcome {
@@ -39,13 +40,43 @@ p.intro {
 
 /*image*/
 
-.landing img.kie-left {
-    width: 250px;
-    max-width: 100%;
-    margin: 0 auto;
-    border-right: 2px #f0ead8 solid;
-    border-bottom: 2px #f0ead8 solid;
-    border-radius: 30% 10% 30% 10%;
+.landing img {
+    width:100%;
+    max-width:260px;
+    display:block;
+    border:2px solid #f0ead8;
+    border-radius:30% 10%;
+    box-shadow:10px 10px 0 #d2bf81;
+}
+
+.button{
+    display:inline-block;
+    background:#d2bf81;
+    color:#43461a;
+    border-radius:15px;
+    box-shadow:0 4px 0 #f0ead8;
+    padding: 12px 24px;
+    margin: 8px 16px 8px 0;
+    font: 700 1rem 'Google Sans Code',monospace;
+    text-decoration: none;
+    cursor:pointer;
+}
+
+.button:hover{
+    color:#43461a;
+    filter:brightness(1.08)
+}
+
+.button.outline{
+    background:transparent;
+    color:#f0ead8;
+    box-shadow:none;
+    border:2px solid #d2bf81;
+}
+
+.button.outline:hover{
+    background:#43461a;
+    color:#d2bf81;
 }
 
 @media only screen and (max-width: 480px) {
@@ -53,3 +84,4 @@ p.intro {
         font-size: 0.9em;
     }
 }
+

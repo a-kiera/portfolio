@@ -2,12 +2,15 @@
 
 /* body */
 
-body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
-    background-color: olive;
+body{
+    display:flex;
+    flex-direction:column;
+    box-sizing: border-box;
+    min-height:100vh;
+    margin:0;
+    background:#53571f;
+    color:#f0ead8;
+    font:16px/1.7 'Google Sans Code',monospace
 }
 
 /* navbar */
@@ -19,7 +22,7 @@ nav {
     position: sticky;
     top: 0;
     padding: 14px 8px;
-    background-color: olive;
+    background-color: #53571f;
     border-bottom: 1px solid #f0ead8;
 }
 
