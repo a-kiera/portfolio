@@ -64,7 +64,7 @@ p.intro {
 
 .button:hover{
     color:#43461a;
-    filter:brightness(1.08)
+    filter:brightness(1.08);
 }
 
 .button.outline{
