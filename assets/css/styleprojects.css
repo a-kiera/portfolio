@@ -4,7 +4,7 @@
 /* projects section */
 
 .projects h3 {
-    color: white;
+    color: #d2bf81;
     font-family: 'Google Sans Code', 'monospace', Arial, sans-serif;
     font-size: 20px;
     text-align: center;
@@ -29,10 +29,25 @@
 
 .description {
     color: #f0ead8;
-    font-family: 'Google Sans Code', 'monospace', Arial, sans-serif;
+    font-family: 'Figtree', 'monospace', Arial, sans-serif;
     font-size: 20px;
     text-align: center;
     margin-top: 10px;
+}
+
+.row p {
+    color: #f0ead8;
+    font-family: 'Figtree', 'monospace', Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+.column a {
+    display: inline-block;
+    font-family: 'Google Sans Code', 'monospace', Arial, sans-serif;
+    font-size: 16px;
+    color:#d2bf81;
+    text-decoration: none;
 }
 
 /*img gallery*/
@@ -51,7 +66,7 @@
 .column {
     flex: 25%;
     max-width: 25%;
-    padding: 0 4px;
+    padding: 8px 4px;
 }
 
 .column img {
@@ -59,6 +74,14 @@
     vertical-align: middle;
     width: 100%;
     align-items: center;
+    aspect-ratio: 3 / 2;        /* same shape for every photo */
+    object-fit: cover;          /* crops instead of stretching */
+    object-position: top;
+}
+
+.column:hover {
+    background-color: #606424;
+    cursor: pointer;
 }
 
 /* Responsive layout - makes a two column-layout instead of four columns */
