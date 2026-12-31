@@ -1,16 +1,29 @@
-# Project Title: Kie's Portfolio #
+# Project Title: Portfolio #
 # Welcome #
-This [portfolio](https://a-kiera.github.io/portfolio/) site is a first venture into the world of development (and so holds a special place in my heart!).
-
+This [portfolio](https://a-kiera.github.io/portfolio/) site is my first attempt at building a site from scratch.
+ 
 # Description #
-I designed this website to submit as a project for the Frontend Plus course I am currently completing with Learning People UK. It is built to showcase eventual future projects and introduce me as a potential candidate to future employers.
+I first designed this website as a project for the Frontend Plus course with Learning People UK. It introduces me to potential employers and showcases my work.
+ 
+Building it from scratch taught me to plan my file structure beforehand, and showed me where I needed extra study, such as responsive design.
+ 
+# Version 2 (current) #
+A simple, retro design with an earthy colour palette.
+ 
+* Home page with profile photo and intro side by side, and buttons to my projects and contact page
+* Current page highlighted in the navigation bar, plus a star favicon
+* About Me page with a CV button and skills shown as tags
+* Projects page with real work:
+  * [Terra Coffee](https://github.com/a-kiera/terra-coffee)
+  * [Pick-Me-Up Quiz](https://github.com/a-kiera/pick-me-up-quiz)
+  * [Portfolio Site](https://github.com/a-kiera/portfolio)
+* Contact form that sends messages through [Formspree](https://formspree.io/)
+* Responsive layouts for desktop, tablet and phone using media queries
+ 
+![version2](https://github.com/a-kiera/portfolio/blob/main/assets/images/kie-portfolio.png)
 
-Being the first independent project that I have started from scratch, I learned the importance of evaluating and planning how to organise your files beforehand for a more efficient coding experience. 
-
-Not only, I also learned what my weak points are and where I should dedicate extra study time, such as ensuring the site is responsive to different screen sizes.
-
+# Version 1 #
 # Features #
-A simple, retro design with earthy colour palette.
 
 * Navigation bar with home link in the shape of a star logo, page links and clickable social media icons
 
@@ -38,10 +51,10 @@ A simple, retro design with earthy colour palette.
 ![good-navbar](https://github.com/a-kiera/portfolio/blob/main/assets/screenshots/good-navbar.png)
 
 # Future Improvements #
-- [ ] Replace placeholder images on 'Projects' page with a responsive gallery that contains photos and descriptions of actual practical work
+- [x] Replace placeholder images on 'Projects' page with a responsive gallery that contains photos and descriptions of actual practical work
 - [ ] Revisit the web design to make it more eye-catching for the user, such as adjusting colour palette or coding more complex page layouts
 - [ ] Incorporating interactive features to keep user engaged: next I would like to work on adding a "guestbook" where it's possible for users who visit the site to sign their name
-- [ ] Better adjust media queries for accessibility, for example navbar text might be small for users with poor eyesight
+- [x] Better adjust media queries for accessibility, for example navbar text might be small for users with poor eyesight
 
 # Technologies #
 * [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) was used to build the structure of the site.
