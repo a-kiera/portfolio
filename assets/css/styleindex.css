@@ -79,9 +79,11 @@ p.intro {
     color:#d2bf81;
 }
 
-@media only screen and (max-width: 480px) {
-    h1, p.welcome, p.intro {
-        font-size: 0.9em;
-    }
+@media (max-width: 640px) {
+    .landing { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 32px; padding: 32px 20px; }
+    .landing img { max-width: 220px; }
+    h1 { font-size: 2rem; }
+    p.intro { font-size: 1.1rem; }
+    .button { margin: 8px; }
 }
 

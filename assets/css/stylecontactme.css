@@ -82,3 +82,9 @@ form .submit {
     cursor: pointer;
 }
 
+@media (max-width: 600px) {
+    .contact { padding: 32px 20px; }
+    .contact h1 { font-size: 2rem; }
+    form .button { justify-self: stretch; }
+}
+
